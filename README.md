@@ -47,7 +47,7 @@
 ## 🗂 Project Structure
 
 ```text
-Item-Inspector AI/
+Item-Inspector-AI/
 ├── backend/
 │   ├── app.py               # This FastAPI file
 │   ├── requirements.txt
@@ -55,9 +55,9 @@ Item-Inspector AI/
 ├── frontend/
 │   └── index.html           # Web UI for uploading images
 ├── sample_images/
-│   └── example_watch.jpg    # Example test image
+│   └── watch.jpg            # Example test image
 ├── just_for_fun/
-│   └── tic_tac_toe.py       # Tic-Tac-Toe AI game
+│   └── tictactoe.py         # Tic-Tac-Toe AI game
 ├── README.md
 ```
 ---
@@ -74,8 +74,8 @@ Item-Inspector AI/
 
 ### 📥 1. Clone the Repo
 
-git clone https://github.com/Rooshikesh/Item-Inspector-AI.git
 ```text
+git clone https://github.com/rooshikeshbhatt/Item-Inspector-AI.git
 cd Item-Inspector-AI/backend
 ```
 ---
@@ -88,8 +88,9 @@ source venv/bin/activate  # Windows: venv\Scripts\activate
 ---
 
 ### 📦 3. Install Dependencies
-
+```text
 pip install -r requirements.txt
+```
 
 ---
 
@@ -160,7 +161,7 @@ This script will print the detected GPUs, framework versions, and whether each i
 When you need a break from debugging and BLIP-2 hallucinations:
 ```text
 cd just_for_fun
-python tic_tac_toe.py
+python tictactoe.py
 ```
 * Supports easy, medium, and hard mode
 * Uses Minimax algorithm in Hard mode to destroy your confidence 🔥
