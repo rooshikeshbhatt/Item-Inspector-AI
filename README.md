@@ -197,6 +197,6 @@ MIT — use it, share it, modify it. Just don’t forget to smile when it works.
 ## ✉️ Contact
 
 **Rooshikesh Bhatt**
-rooshikeshbhatt.com
+[rooshikeshbhatt.com](https://rooshikeshbhatt.com)
 
 ---
